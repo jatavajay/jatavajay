@@ -1,19 +1,89 @@
-# 💫 About Me:
-Hi 👋 I'm Ajay Jatav, a Computer Science undergraduate passionate about problem-solving,<br>data structures, and building real-world web applications.<br><br>🛠️ Currently Working On<br>• Data Structures & Algorithms (LeetCode, competitive coding)<br>• Full-stack web projects using React and Flask<br>• Improving system design and backend fundamentals<br><br>🤝 Looking to Collaborate On<br>• Open-source projects (Web Development, Backend, Python)<br>• Beginner-friendly DSA or full-stack projects<br><br>🙏 Looking for Help With<br>• System design basics<br>• Writing clean, scalable backend code<br>• Open-source contribution best practices<br><br>🌱 Currently Learning<br>• Advanced DSA & problem-solving techniques<br>• React, REST APIs, and backend optimization<br>• Databases and real-world project architecture<br><br>💬 Ask Me About<br>• Data Structures & Algorithms (arrays, strings, trees, graphs)<br>• Python & Java fundamentals<br>• React + Flask project structure<br><br>⚡ Fun Fact<br>Solved 150+ LeetCode problems and enjoy simplifying complex problems 🚀<br><br>🎯 Goal<br>To become a strong software engineer by mastering core CS concepts<br>and building impactful real-world applications.<br>
+<h1 align="center">Hi, I'm Ajay Jatav 👋</h1>
+<h3 align="center">Full-stack developer & CS student · Python · React · Flask · DSA</h3>
 
+<p align="center">
+  <a href="https://github.com/jatavajay"><img src="https://img.shields.io/badge/GitHub-jatavajay-181717?style=for-the-badge&logo=github" /></a>
+  <a href="https://www.linkedin.com/in/ajay-jatav-b15428207"><img src="https://img.shields.io/badge/LinkedIn-Ajay%20Jatav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/ajay_jatav12876"><img src="https://img.shields.io/badge/X-ajay__jatav12876-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="mailto:jatavajay09@gmail.com"><img src="https://img.shields.io/badge/Email-jatavajay09%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ajay-jatav-b15428207/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@jatavaj09) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/https://stackoverflow.com/users/30119308/ajay-jatav) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/ajay_jatav12876) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@AjayChandravanshi-j6i) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jatavaj09@gmail.com) 
+---
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=jatavajay&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=jatavajay&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=jatavajay&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 👨‍💻 About Me
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=jatavajay&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+- 🎓 Computer Science undergrad, focused on **data structures & algorithms** (150+ LeetCode problems)
+- 🌐 Building **end-to-end web apps**: React frontends, Flask backends, REST APIs, JWT auth
+- 🧠 Exploring **data analysis and machine learning** with Python
+- 🤝 Open to collaboration on open-source and team projects
+- 🌱 Currently learning: system design, cloud deployment, and advanced ML
 
-### ✍️ Random Dev Quote
-"I believe strong fundamentals and consistent practice create great developers."
+---
+
+## 🛠️ Tech Stack
+
+**Languages:** ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Frontend:** ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Backend & Databases:** ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+
+**Data & ML:** ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+
+**Tools & DevOps:** ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+**Deployment:** ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) ![Render](https://img.shields.io/badge/-Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![Railway](https://img.shields.io/badge/-Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Links |
+|---|---|---|
+| **RepairSetu** | Repair service platform | [Code](https://github.com/jatavajay/RepairSetu) |
+| **JobHunt** | Job listing & application app | [Code](https://github.com/jatavajay/JobHunt) |
+| **EventHub** | Event management app (collaboration) | [Code](https://github.com/Himanshu-86/EventHub) |
+| **Plant Disease Domain Gap Analysis** | ML research on domain gap in plant disease detection | [Code](https://github.com/jatavajay) |
+| **Speek Interpreter** | Speech-based interpreter | [Code](https://github.com/jatavajay) |
+| **Logic Evaluator** | Logic expression evaluator | [Code](https://github.com/jatavajay) |
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jatavajay&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jatavajay&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jatavajay&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jatavajay&label=Profile+views&color=0e75b6&style=flat" />
+</p>
+
+---
+
+## 🏆 LeetCode
+
+<p align="center">
+  <a href="https://leetcode.com/u/jatavajay/"><img src="https://leetcode-stats-card.vercel.app/api?username=jatavajay&theme=dark" /></a>
+</p>
+
+---
+
+## 🎓 Certifications
+
+- Generative AI Certificate
+- Prompt Engineering & GitHub Copilot
+- SQL Certificate
+- Python Certificate
+- Outskill Certificate
+
+📄 [View resume](https://github.com/jatavajay/cinematic-portfolio/blob/main/public/Ajay_Jatav_Resume.pdf) · 🌐 Portfolio: *add your deployed URL here*
+
+---
+
+<p align="center"><i>"Strong fundamentals + consistent practice = progress."</i></p>
