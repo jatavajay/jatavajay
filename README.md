@@ -70,10 +70,6 @@ For the full story, projects and certificates, visit my **[portfolio](https://aj
 </p>
 
 <p align="center">
-  <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=jatavajay&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
   <a href="https://github.com/search?q=author%3Ajatavajay+type%3Apr">
     <img alt="Pull requests" src="https://img.shields.io/badge/Pull%20Requests-live%20count%20↗-181717?style=flat-square&logo=github" />
   </a>
@@ -85,7 +81,7 @@ For the full story, projects and certificates, visit my **[portfolio](https://aj
 
 <p align="center">
   <a href="https://leetcode.com/u/jatavajay/">
-    <img alt="LeetCode stats" src="https://leetcode-stats-card.vercel.app/api?username=jatavajay&theme=dark" />
+    <img alt="LeetCode stats" src="https://leetcard.jacoblin.cool/jatavajay?theme=dark&ext=heatmap" />
   </a>
 </p>
 
