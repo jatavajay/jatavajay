@@ -1,0 +1,27 @@
+name: Refresh Profile Cards
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install Pillow
+      - name: Regenerate SVG cards from live contribution data
+        run: python generate_cards.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "Ajay Jatav"
+          git config user.email "181382298+jatavajay@users.noreply.github.com"
+          git add assets/*.svg
+          git diff --cached --quiet || (git commit -m "chore: refresh profile cards" && git push)
