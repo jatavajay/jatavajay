@@ -104,6 +104,12 @@ Coursework: DSA, AI/ML, DBMS, OOP, Python, Java · 🏆 **100% B.Tech CS scholar
 </p>
 
 <p align="center">
+  <a href="https://github.com/jatavajay">
+    <img width="100%" alt="GitHub contribution heatmap" src="https://ghchart.rshah.org/40c463/jatavajay" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://leetcode.com/u/AjayJatav/">
     <img alt="LeetCode stats" src="https://leetcard.jacoblin.cool/AjayJatav?theme=dark&font=Inter&ext=heatmap" />
   </a>
