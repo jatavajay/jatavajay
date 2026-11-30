@@ -14,7 +14,7 @@
 *Building web applications that solve real-world problems, where clean code meets practical impact.*
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jatavajay09@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajay-jatav-b15428207)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajay-jatav2004)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jatavajay)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/AjayJatav/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ajay_jatav12876)
@@ -35,10 +35,10 @@
 
 ### 👨‍💻 Who am I?
 
-- 🎓 **B.Tech in Computer Science** (2022 – May 2027) • Sitare University with SRMU, Lucknow
+- 🎓 **B.Tech in Computer Science** (2024 – May 2027) • Sitare University with SRMU, Lucknow
 - 🏆 On a **100% merit-based scholarship** from the Sitare Foundation
 - 💻 **Full Stack Developer** building React frontends, Flask & Node.js backends, REST APIs and JWT auth
-- 🧠 Strong foundation in **DSA, OOP, DBMS and AI/ML**, with **215+ LeetCode** problems solved
+- 🧠 Strong foundation in **DSA, OOP, DBMS and AI/ML**, with <!--LC_TOTAL_TEXT-->**216+ LeetCode**<!--/LC_TOTAL_TEXT--> problems solved
 - 🔬 Contributed to **deep-learning research** on domain shift in plant-disease classification
 - 💼 Open to **internships, junior developer roles and open-source collaboration**
 
@@ -57,10 +57,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=1f232a&height=110&section=header&text=🏆%20Competitive%20Programming&fontSize=30&fontColor=ffffff" alt="Competitive Programming" />
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-215+%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/AjayJatav/)
-![Easy](https://img.shields.io/badge/Easy-136-00B8A3?style=for-the-badge)
+<!--LC_BADGES:START-->
+[![LeetCode](https://img.shields.io/badge/LeetCode-216+%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/AjayJatav/)
+![Easy](https://img.shields.io/badge/Easy-137-00B8A3?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-74-FFC01E?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-5-EF4743?style=for-the-badge)
+<!--LC_BADGES:END-->
 
 <table>
 <tr>
@@ -208,7 +210,7 @@ Research on lab-to-field domain shift (PlantVillage → PlantDoc): dataset curat
 
 | | |
 |---|---|
-| 🎓 **B.Tech in Computer Science**, Sitare University with SRMU, Lucknow | 2022 – May 2027 |
+| 🎓 **B.Tech in Computer Science**, Sitare University with SRMU, Lucknow | 2024 – May 2027 |
 | 🏆 **100% B.Tech CS Scholarship**, Sitare Foundation | Oct 2024 – Present |
 | 💻 [Full Stack Web Development, Outskill Program](https://ajay-jatav.netlify.app/certificates/outskill.pdf) | 2025 |
 | 🤖 [Generative AI](https://ajay-jatav.netlify.app/certificates/GEN_AI_Certificate.pdf) • [Prompt Engineering & GitHub Copilot](https://ajay-jatav.netlify.app/certificates/Prompt_EngAndGithubCopilot.pdf) | 2025 |
@@ -239,7 +241,7 @@ Research on lab-to-field domain shift (PlantVillage → PlantDoc): dataset curat
 
 I'm looking for **internships and junior developer roles**. If you're hiring or building something interesting, let's talk!
 
-📧 [jatavajay09@gmail.com](mailto:jatavajay09@gmail.com) • 🌐 [Portfolio](https://ajay-jatav.netlify.app/) • 💼 [LinkedIn](https://www.linkedin.com/in/ajay-jatav-b15428207)
+📧 [jatavajay09@gmail.com](mailto:jatavajay09@gmail.com) • 🌐 [Portfolio](https://ajay-jatav.netlify.app/) • 💼 [LinkedIn](https://www.linkedin.com/in/ajay-jatav2004)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="" width="100%" />
 

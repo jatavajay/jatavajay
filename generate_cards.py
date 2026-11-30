@@ -21,9 +21,11 @@ from urllib.request import Request, urlopen
 from PIL import Image, ImageEnhance, ImageOps
 
 USERNAME = "jatavajay"
+LEETCODE_USER = "AjayJatav"
 USER_ID = 181382298
 DISPLAY_NAME = "Ajay Jatav"
-OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
+ROOT = os.path.dirname(os.path.abspath(__file__))
+OUT_DIR = os.path.join(ROOT, "assets")
 
 BG = "#0d1117"
 BORDER = "#30363d"
@@ -204,7 +206,7 @@ INFO = [
     ("kv", "Name", "Ajay Jatav"),
     ("kv", "Role", "Full Stack Developer"),
     ("kv", "College", "Sitare University (SRMU, Lucknow)"),
-    ("kv", "Degree", "B.Tech CS · 2022 - May 2027"),
+    ("kv", "Degree", "B.Tech CS · 2024 - May 2027"),
     ("kv", "Portfolio", "ajay-jatav.netlify.app"),
     ("gap", ""),
     ("sec", "Stack"),
@@ -217,13 +219,13 @@ INFO = [
     ("gap", ""),
     ("sec", "Highlights"),
     ("li", "100% merit scholarship · Sitare Foundation"),
-    ("li", "215+ LeetCode problems solved"),
+    ("li", "{lc_total}+ LeetCode problems solved"),
     ("li", "6+ full-stack & ML projects shipped"),
     ("li", "5 certifications (GenAI, Python, SQL...)"),
 ]
 
 
-def build_info():
+def build_info(stats):
     w, lh, top = 470, 21, 62
     h = top + len(INFO) * lh + 40
     out = [
@@ -252,6 +254,7 @@ def build_info():
         elif kind == "sec":
             out.append(f'<text {d} x="22" y="{y}" fill="{ACCENT}" font-size="13" font-weight="bold" font-family="{FONT}">— {esc(item[1])}</text>')
         elif kind == "li":
+            item = (kind, item[1].format(**stats))
             out.append(
                 f'<text {d} x="22" y="{y}" font-size="13" font-family="{FONT}">'
                 f'<tspan fill="{GREEN}">▸ </tspan><tspan fill="{TEXT}">{esc(item[1])}</tspan></text>'
@@ -269,7 +272,56 @@ def build_info():
     write("info-card.svg", "\n".join(out))
 
 
+# ---------------------------------------------------------------------------
+# 4. Live LeetCode stats -> README badges
+# ---------------------------------------------------------------------------
+def fetch_leetcode():
+    import json
+    query = ('{matchedUser(username:"%s"){submitStats{acSubmissionNum{difficulty count}}}}' % LEETCODE_USER)
+    req = Request(
+        "https://leetcode.com/graphql",
+        data=json.dumps({"query": query}).encode(),
+        headers={"Content-Type": "application/json", "User-Agent": "profile-card-generator",
+                 "Referer": "https://leetcode.com"},
+    )
+    with urlopen(req, timeout=60) as r:
+        data = json.load(r)
+    counts = {d["difficulty"]: d["count"] for d in data["data"]["matchedUser"]["submitStats"]["acSubmissionNum"]}
+    return {"lc_total": counts["All"], "lc_easy": counts["Easy"], "lc_medium": counts["Medium"], "lc_hard": counts["Hard"]}
+
+
+def update_readme(stats):
+    path = os.path.join(ROOT, "README.md")
+    with open(path, encoding="utf-8") as f:
+        text = f.read()
+    badges = "\n".join([
+        "<!--LC_BADGES:START-->",
+        f"[![LeetCode](https://img.shields.io/badge/LeetCode-{stats['lc_total']}+%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/{LEETCODE_USER}/)",
+        f"![Easy](https://img.shields.io/badge/Easy-{stats['lc_easy']}-00B8A3?style=for-the-badge)",
+        f"![Medium](https://img.shields.io/badge/Medium-{stats['lc_medium']}-FFC01E?style=for-the-badge)",
+        f"![Hard](https://img.shields.io/badge/Hard-{stats['lc_hard']}-EF4743?style=for-the-badge)",
+        "<!--LC_BADGES:END-->",
+    ])
+    text = re.sub(r"<!--LC_BADGES:START-->.*?<!--LC_BADGES:END-->", lambda _: badges, text, flags=re.S)
+    text = re.sub(r"<!--LC_TOTAL_TEXT-->.*?<!--/LC_TOTAL_TEXT-->",
+                  lambda _: f"<!--LC_TOTAL_TEXT-->**{stats['lc_total']}+ LeetCode**<!--/LC_TOTAL_TEXT-->", text)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text)
+    print("updated README.md with", stats)
+
+
 if __name__ == "__main__":
+    try:
+        stats = fetch_leetcode()
+    except Exception as exc:  # keep the last known numbers if LeetCode is unreachable
+        print("LeetCode fetch failed:", exc)
+        stats = None
     build_contribution()
     build_terminal()
-    build_info()
+    if not stats:
+        with open(os.path.join(ROOT, "README.md"), encoding="utf-8") as f:
+            last = re.search(r"LeetCode-(\d+)\+%20Solved", f.read())
+        stats_for_card = {"lc_total": last.group(1) if last else "200"}
+    build_info(stats or stats_for_card)
+    if stats:
+        update_readme(stats)

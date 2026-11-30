@@ -1,9 +1,14 @@
-name: Refresh Profile Cards
+name: Refresh Profile Stats
 
 on:
   schedule:
-    - cron: "30 0 * * *"
+    - cron: "0 */6 * * *"   # every 6 hours
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - generate_cards.py
+      - .github/workflows/update-cards.yml
 
 jobs:
   refresh:
@@ -17,11 +22,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install Pillow
-      - name: Regenerate SVG cards from live contribution data
+      - name: Regenerate cards and README stats from live GitHub + LeetCode data
         run: python generate_cards.py
       - name: Commit if anything changed
         run: |
           git config user.name "Ajay Jatav"
           git config user.email "181382298+jatavajay@users.noreply.github.com"
-          git add assets/*.svg
-          git diff --cached --quiet || (git commit -m "chore: refresh profile cards" && git push)
+          git add README.md assets/*.svg
+          git diff --cached --quiet || (git commit -m "chore: refresh profile stats" && git push)
