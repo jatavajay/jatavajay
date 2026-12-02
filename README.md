@@ -38,7 +38,7 @@
 - 🎓 **B.Tech in Computer Science** (2024 – May 2027) • Sitare University with SRMU, Lucknow
 - 🏆 On a **100% merit-based scholarship** from the Sitare Foundation
 - 💻 **Full Stack Developer** building React frontends, Flask & Node.js backends, REST APIs and JWT auth
-- 🧠 Strong foundation in **DSA, OOP, DBMS and AI/ML**, with <!--LC_TOTAL_TEXT-->**216+ LeetCode**<!--/LC_TOTAL_TEXT--> problems solved
+- 🧠 Strong foundation in **DSA, OOP, DBMS and AI/ML**, with <!--LC_TOTAL_TEXT-->**217+ LeetCode**<!--/LC_TOTAL_TEXT--> problems solved
 - 🔬 Contributed to **deep-learning research** on domain shift in plant-disease classification
 - 💼 Open to **internships, junior developer roles and open-source collaboration**
 
@@ -58,8 +58,8 @@
 <img src="https://capsule-render.vercel.app/api?type=soft&color=1f232a&height=110&section=header&text=🏆%20Competitive%20Programming&fontSize=30&fontColor=ffffff" alt="Competitive Programming" />
 
 <!--LC_BADGES:START-->
-[![LeetCode](https://img.shields.io/badge/LeetCode-216+%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/AjayJatav/)
-![Easy](https://img.shields.io/badge/Easy-137-00B8A3?style=for-the-badge)
+[![LeetCode](https://img.shields.io/badge/LeetCode-217+%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/AjayJatav/)
+![Easy](https://img.shields.io/badge/Easy-138-00B8A3?style=for-the-badge)
 ![Medium](https://img.shields.io/badge/Medium-74-FFC01E?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-5-EF4743?style=for-the-badge)
 <!--LC_BADGES:END-->
