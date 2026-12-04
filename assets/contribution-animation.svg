@@ -6,7 +6,7 @@
 @keyframes glow{0%{opacity:0}5%{opacity:1}14%{opacity:0}100%{opacity:0}}
 </style>
 <rect x=".5" y=".5" width="793" height="165" rx="14" fill="#0d1117" stroke="#30363d"/>
-<text x="36" y="22" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><tspan fill="#39d353">335</tspan> contributions in the last year</text>
+<text x="36" y="22" fill="#c9d1d9" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><tspan fill="#39d353">336</tspan> contributions in the last year</text>
 <text x="8" y="57" fill="#8b949e" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Mon</text>
 <text x="8" y="85" fill="#8b949e" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Wed</text>
 <text x="8" y="113" fill="#8b949e" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Fri</text>
